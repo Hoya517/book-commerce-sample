@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/.gradle/
+*/src/main/generated/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# 환경변수
+.env
+
+# Gradle local config (Java 경로 등 머신별 설정)
+gradle.properties
+
+# OS
+.DS_Store

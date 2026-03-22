@@ -1,0 +1,9 @@
+CREATE DATABASE member_db;
+CREATE DATABASE product_db;
+CREATE DATABASE order_db;
+CREATE DATABASE payment_db;
+
+GRANT ALL PRIVILEGES ON DATABASE member_db TO notfound;
+GRANT ALL PRIVILEGES ON DATABASE product_db TO notfound;
+GRANT ALL PRIVILEGES ON DATABASE order_db TO notfound;
+GRANT ALL PRIVILEGES ON DATABASE payment_db TO notfound;

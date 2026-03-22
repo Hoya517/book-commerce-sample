@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: member-service
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/member_db}
+    username: ${DB_USERNAME:notfound}
+    password: ${DB_PASSWORD:password}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        default_schema: public
+
+server:
+  port: 19092
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_DEFAULT_ZONE:http://localhost:19090/eureka/}
+
+service:
+  jwt:
+    secret-key: ${JWT_SECRET_KEY}
+    access-expiration: 3600000
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
